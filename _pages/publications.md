@@ -13,9 +13,3 @@ nav_order: 2
 <div class="publications">
   {% bibliography --query @article %}
 </div>
-
-## Conference abstracts
-
-<div class="publications">
-  {% bibliography --query @inproceedings %}
-</div>

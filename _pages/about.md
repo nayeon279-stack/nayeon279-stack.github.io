@@ -36,5 +36,8 @@ permalink: /
 
 ## Education
 
-- **Graduate studies**, Chemical and Biomolecular Engineering, Yonsei University · March 2025–present
-- **Undergraduate studies**, Chemical and Biomolecular Engineering, Yonsei University · March 2021–February 2025
+**March 2025–Present**<br />
+**Graduate studies** in Chemical and Biomolecular Engineering, Yonsei University
+
+**March 2021–February 2025**<br />
+**Bachelor’s degree** in Chemical and Biomolecular Engineering, Yonsei University
