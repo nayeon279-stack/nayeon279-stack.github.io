@@ -1,0 +1,50 @@
+.home-profile {
+  display: grid;
+  grid-template-columns: minmax(0, 14.5rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 2.5rem);
+  margin-block-end: clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.home-profile__portrait {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 0.5rem;
+}
+
+.home-profile h1 {
+  margin-block: 0 0.5rem;
+}
+
+.home-profile__affiliation {
+  margin-block: 0 1rem;
+  line-height: 1.55;
+}
+
+.home-profile__contacts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.45rem 0.85rem;
+  margin-block: 0;
+}
+
+.home-profile__contacts dt {
+  font-weight: 600;
+}
+
+.home-profile__contacts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 40rem) {
+  .home-profile {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .home-profile__portrait {
+    max-inline-size: 13rem;
+  }
+}
