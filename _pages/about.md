@@ -2,33 +2,36 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+subtitle: Digital Twin Battery Laboratory (DTBL), Yonsei University
+selected_papers: false
+social: false
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a graduate researcher in the Department of Chemical and Biomolecular Engineering at Yonsei University.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+## Research interests
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+- Lithium metal batteries
+- Lithium–sulfur batteries
+- Simulation of all-solid-state batteries
+
+## Education
+
+- **Graduate studies**, Chemical and Biomolecular Engineering, Yonsei University · March 2025–present
+- **Undergraduate studies**, Chemical and Biomolecular Engineering, Yonsei University · March 2021–February 2025
+
+## Research projects
+
+- 800 Wh/L급 고에너지밀도 리튬금속 전지 개발 (글로벌 TOP 전략연구단, GT 1)
+- 열화 발화 원인 분석을 위한 입체 이미징 기반 배터리 진단 기술 개발 (이어달리기)
+- 3차원 디지털 트윈 기반 분리막 압축 거동 및 성능 상관성 분석 기술 개발
+
+## Contact
+
+[nayeon.gang@yonsei.ac.kr](mailto:nayeon.gang@yonsei.ac.kr)
+
+Room 155, Engineering Building 1, Yonsei University
