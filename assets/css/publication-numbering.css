@@ -1,0 +1,12 @@
+.numbered-publications {
+  counter-reset: publication;
+}
+
+.numbered-publications > ol.bibliography > li {
+  counter-increment: publication;
+}
+
+.numbered-publications > ol.bibliography > li .title::before {
+  content: counter(publication) ". ";
+  font-variant-numeric: tabular-nums;
+}
